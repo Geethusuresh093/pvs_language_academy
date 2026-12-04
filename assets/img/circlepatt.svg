@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+
+  <g transform="rotate(-135 450 450)">
+
+    <!-- Outer -->
+    <circle cx="450" cy="450" r="330" fill="none" stroke="#0C4DA2" stroke-width="55" stroke-linecap="round" stroke-dasharray="1555 520" opacity=".08"></circle>
+
+    <!-- Ring 2 -->
+    <circle cx="450" cy="450" r="260" fill="none" stroke="#0C4DA2" stroke-width="55" stroke-linecap="round" stroke-dasharray="1225 410" opacity=".12"></circle>
+
+    <!-- Ring 3 -->
+    <circle cx="450" cy="450" r="190" fill="none" stroke="#0C4DA2" stroke-width="55" stroke-linecap="round" stroke-dasharray="895 300" opacity=".16"></circle>
+
+    <!-- Ring 4 -->
+    <circle cx="450" cy="450" r="120" fill="none" stroke="#0C4DA2" stroke-width="55" stroke-linecap="round" stroke-dasharray="565 190" opacity=".20"></circle>
+
+  </g>
+
+</svg>

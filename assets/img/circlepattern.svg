@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+    <defs>
+        <style>
+            .light { fill:#2b6cb0; opacity:.08; }
+            .medium { fill:#2b6cb0; opacity:.12; }
+            .dark { fill:#2b6cb0; opacity:.18; }
+        </style>
+    </defs>
+
+    <!-- Outer Ring -->
+    <path class="medium" d="M400 40
+        A360 360 0 0 1 720 280
+        L630 315
+        A265 265 0 0 0 400 135
+        Z"></path>
+
+    <path class="light" d="M720 280
+        A360 360 0 0 1 760 540
+        L665 520
+        A265 265 0 0 0 630 315
+        Z"></path>
+
+    <path class="medium" d="M670 620
+        A360 360 0 0 1 430 760
+        L425 665
+        A265 265 0 0 0 605 560
+        Z"></path>
+
+    <path class="light" d="M350 760
+        A360 360 0 0 1 90 610
+        L170 560
+        A265 265 0 0 0 360 665
+        Z"></path>
+
+    <path class="medium" d="M40 400
+        A360 360 0 0 1 180 90
+        L235 165
+        A265 265 0 0 0 135 400
+        Z"></path>
+
+    <!-- Middle Ring -->
+    <path class="dark" d="M400 150
+        A250 250 0 0 1 610 290
+        L550 315
+        A185 185 0 0 0 400 215
+        Z"></path>
+
+    <path class="light" d="M610 290
+        A250 250 0 0 1 645 470
+        L580 455
+        A185 185 0 0 0 550 315
+        Z"></path>
+
+    <path class="dark" d="M570 550
+        A250 250 0 0 1 395 650
+        L395 585
+        A185 185 0 0 0 520 510
+        Z"></path>
+
+    <path class="light" d="M325 645
+        A250 250 0 0 1 165 520
+        L225 490
+        A185 185 0 0 0 335 580
+        Z"></path>
+
+    <path class="dark" d="M150 400
+        A250 250 0 0 1 260 190
+        L305 240
+        A185 185 0 0 0 215 400
+        Z"></path>
+
+    <!-- Inner Circle -->
+    <circle cx="400" cy="400" r="120" fill="none" stroke="#2b6cb0" stroke-opacity=".08" stroke-width="45"></circle>
+</svg>
